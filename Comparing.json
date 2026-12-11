@@ -86,7 +86,483 @@
   "audioQuestion": "",
   "answer": "",
   "Image": ""
-}
+},
+[
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "can lead to",
+    "arabic": "يمكن أن يؤدي إلى",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "Poor time management can lead to lower academic performance.",
+    "arabic": "يمكن أن يؤدي سوء إدارة الوقت إلى انخفاض الأداء الأكاديمي.",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "may lead to",
+    "arabic": "قد يؤدي إلى",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "Excessive stress may lead to health problems.",
+    "arabic": "قد يؤدي الإجهاد المفرط إلى مشكلات صحية.",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "so as to",
+    "arabic": "لكي / بغرض",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "The data were analyzed so as to identify important trends.",
+    "arabic": "تم تحليل البيانات لكي يتم تحديد الاتجاهات المهمة.",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "such that",
+    "arabic": "بحيث",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "The instructions were written such that all students could understand them.",
+    "arabic": "كُتبت التعليمات بحيث يستطيع جميع الطلاب فهمها.",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "a change in",
+    "arabic": "تغير في",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "A change in teaching methods improved student engagement.",
+    "arabic": "أدى تغير في أساليب التدريس إلى تحسين مشاركة الطلاب.",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "is consistent with",
+    "arabic": "يتوافق مع",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "This finding is consistent with previous research.",
+    "arabic": "تتوافق هذه النتيجة مع الأبحاث السابقة.",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "as a consequence of",
+    "arabic": "نتيجةً لـ",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "Several classes were cancelled as a consequence of the storm.",
+    "arabic": "أُلغيت عدة حصص نتيجةً للعاصفة.",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "a consequence of",
+    "arabic": "نتيجة لـ",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "Fatigue is often a consequence of inadequate sleep.",
+    "arabic": "يكون التعب غالباً نتيجةً لقلة النوم.",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "the consequences of",
+    "arabic": "عواقب / نتائج",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "Researchers studied the consequences of climate change.",
+    "arabic": "درس الباحثون عواقب التغير المناخي.",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "difference in",
+    "arabic": "اختلاف في",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "There was a significant difference in achievement levels.",
+    "arabic": "كان هناك اختلاف كبير في مستويات الإنجاز.",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "differences in",
+    "arabic": "اختلافات في",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "The study examined differences in learning styles.",
+    "arabic": "فحصت الدراسة الاختلافات في أساليب التعلم.",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "a number of different",
+    "arabic": "عدد من الأنواع المختلفة",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "The experiment used a number of different techniques.",
+    "arabic": "استخدمت التجربة عدداً من التقنيات المختلفة.",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "different from",
+    "arabic": "مختلف عن",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "This approach is different from traditional methods.",
+    "arabic": "هذا الأسلوب مختلف عن الطرق التقليدية.",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "variation in",
+    "arabic": "تباين في",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "There was considerable variation in student performance.",
+    "arabic": "كان هناك تباين كبير في أداء الطلاب.",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "whether or not",
+    "arabic": "سواء كان أم لا",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "The study investigated whether or not the program was effective.",
+    "arabic": "بحثت الدراسة فيما إذا كان البرنامج فعالاً أم لا.",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "this is not the case",
+    "arabic": "هذا ليس هو الحال",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "Some people believe the policy is ineffective, but this is not the case.",
+    "arabic": "يعتقد بعض الناس أن السياسة غير فعالة، لكن هذا ليس هو الحال.",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "not necessarily",
+    "arabic": "ليس بالضرورة",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "High scores do not necessarily indicate deep understanding.",
+    "arabic": "لا تشير الدرجات المرتفعة بالضرورة إلى فهم عميق.",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "in much the same way",
+    "arabic": "بالطريقة نفسها تقريباً",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "Language is learned in much the same way across many cultures.",
+    "arabic": "يتم تعلم اللغة بالطريقة نفسها تقريباً عبر العديد من الثقافات.",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "in much the same way as",
+    "arabic": "بالطريقة نفسها تقريباً كما",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  },
+  {
+    "speaker": "",
+    "keyWord": "",
+    "definition": "",
+    "english": "Children learn vocabulary in much the same way as they learn grammar.",
+    "arabic": "يتعلم الأطفال المفردات بالطريقة نفسها تقريباً التي يتعلمون بها القواعد.",
+    "refer_to": "",
+    "back_to": "",
+    "audio": "",
+    "audioQuestion": "",
+    "answer": ""
+  }
+]
 
 ]
 }
